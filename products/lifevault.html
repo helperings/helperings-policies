@@ -4,6 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="referrer" content="no-referrer">
+  <meta name="description" content="LifeVault by Helperings — a private, encrypted personal vault for documents, notes, reminders, finances, and everyday records on Android.">
   <title>LifeVault by Helperings</title>
   <link rel="icon" href="../assets/favicon.ico">
   <link rel="stylesheet" href="../styles/tokens.css">
@@ -35,43 +36,147 @@
 
   <main id="main">
     <section class="product-hero">
-      <div class="container container-narrow reveal is-visible">
-        <div class="breadcrumb">
-          <a href="../index.html">Home</a>
-          <span>/</span>
-          <span>LifeVault</span>
+      <div class="container product-hero-grid">
+        <div class="reveal is-visible">
+          <div class="breadcrumb">
+            <a href="../index.html">Home</a>
+            <span>/</span>
+            <span>LifeVault</span>
+          </div>
+          <span class="card-badge" style="display:inline-block;margin-bottom:var(--helperings-space-12)">by Helperings · Android</span>
+          <h1>Your personal life, safely organized on your device.</h1>
+          <p class="lead" style="margin-top:var(--helperings-space-16);color:var(--helperings-muted);font-size:1.12rem;max-width:52ch;">
+            LifeVault keeps your personal documents, notes, reminders, finances, and health logs in one encrypted place — with no account required and no direct internet permission.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#features">Explore features</a>
+            <a class="btn btn-secondary" href="../lifevault.html">Privacy policy</a>
+          </div>
         </div>
-        <span class="card-badge" style="display:inline-block;margin-bottom:var(--helperings-space-12)">by Helperings · Android</span>
-        <h1>LifeVault</h1>
-        <p class="lead" style="margin-top:var(--helperings-space-16);color:var(--helperings-muted);font-size:1.12rem;">
-          A private personal vault for organizing your notes, documents, reminders, and everyday records directly on your device — no account required.
-        </p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="../lifevault.html">Read privacy policy</a>
-          <a class="btn btn-secondary" href="../deletion.html">Delete data guide</a>
+
+        <div class="reveal is-visible reveal-delay-1" aria-label="LifeVault app preview illustration">
+          <div class="device-frame">
+            <div class="device-screen">
+              <div class="device-notch" aria-hidden="true"></div>
+              <div class="mock-bar">
+                <span>LifeVault</span>
+                <span class="mock-pill">Encrypted</span>
+              </div>
+              <div class="mock-card">
+                <strong>Personal documents</strong>
+                <span>IDs, insurance &amp; important PDFs</span>
+              </div>
+              <div class="mock-card">
+                <strong>Notes &amp; reminders</strong>
+                <span>Private checklists &amp; due dates</span>
+              </div>
+              <div class="mock-card">
+                <strong>Finances &amp; fitness log</strong>
+                <span>Daily entries &amp; summaries offline</span>
+              </div>
+              <div class="mock-card">
+                <strong>Biometric lock</strong>
+                <span>Protected by Android device auth</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="stat-grid reveal">
+          <div class="stat-card">
+            <strong>No account</strong>
+            <span>Open and use LifeVault immediately without signing up.</span>
+          </div>
+          <div class="stat-card">
+            <strong>Encrypted local vault</strong>
+            <span>Database and attachments stay encrypted on your device.</span>
+          </div>
+          <div class="stat-card">
+            <strong>No internet permission</strong>
+            <span>Your records never leave your phone unless you export or share.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2>Everything you need in one calm place</h2>
+          <p>Designed to replace scattered notes, photos, and spreadsheets with a single organized vault.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card reveal">
+            <h3>Documents &amp; attachments</h3>
+            <p>Store important files, insurance details, emergency notes, and personal records with encrypted local attachment storage.</p>
+          </article>
+          <article class="card reveal reveal-delay-1">
+            <h3>Finances, notes &amp; reminders</h3>
+            <p>Keep everyday entries, personal notes, and timely reminders neatly separated from your cloud apps.</p>
+          </article>
+          <article class="card reveal reveal-delay-2">
+            <h3>Fitness &amp; health notes</h3>
+            <p>Log meals, calories, workouts, sets, reps, and weights for daily summaries — strictly for personal record keeping on your device.</p>
+          </article>
+          <article class="card reveal">
+            <h3>Biometric protection</h3>
+            <p>Use Android biometric authentication to lock access to your vault. Adjust lock and notification visibility anytime.</p>
+          </article>
+          <article class="card reveal reveal-delay-1">
+            <h3>Encrypted backups</h3>
+            <p>Create password-protected backups and store them wherever you choose, keeping full control over your recovery key.</p>
+          </article>
+          <article class="card reveal reveal-delay-2">
+            <h3>Lifetime Pro via Google Play</h3>
+            <p>Transparent billing and restoration handled by Google Play, with no advertising or subscriptions required.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section section-alt">
+      <div class="container container-narrow">
+        <div class="section-header reveal">
+          <h2>Frequently asked questions</h2>
+          <p>Quick answers about privacy, backups, and how LifeVault works.</p>
+        </div>
+        <div class="faq-list reveal">
+          <details class="faq-item">
+            <summary>Do I need a Helperings account to use LifeVault?</summary>
+            <div class="faq-body">No. LifeVault works completely without an account. All records, attachments, and settings are stored directly on your device.</div>
+          </details>
+          <details class="faq-item">
+            <summary>Does LifeVault upload my data to a server?</summary>
+            <div class="faq-body">No. LifeVault has no direct internet permission. Data only leaves your device if you explicitly export or share a backup to another app or cloud service you choose.</div>
+          </details>
+          <details class="faq-item">
+            <summary>What happens if I forget my backup password?</summary>
+            <div class="faq-body">Keep backup passwords somewhere safe. Because LifeVault does not store your passwords on a server, it cannot recover a lost backup password.</div>
+          </details>
+          <details class="faq-item">
+            <summary>How do I delete my data?</summary>
+            <div class="faq-body">Use the erase control inside LifeVault Settings or clear app storage in Android settings. Remember to remove any separate backups you saved elsewhere. See the <a href="../deletion.html">data deletion guide</a> for details.</div>
+          </details>
         </div>
       </div>
     </section>
 
     <section class="section">
-      <div class="container container-narrow">
-        <div class="section-header reveal">
-          <h2>Highlights</h2>
+      <div class="container">
+        <div class="cta-banner reveal">
+          <div>
+            <h2>Transparent by design</h2>
+            <p>Read the full privacy policy or reach out to support if you have any questions about LifeVault.</p>
+          </div>
+          <div class="hero-actions" style="margin-top:0">
+            <a class="btn btn-primary" href="../lifevault.html">Read privacy policy</a>
+            <a class="btn btn-secondary" href="../support.html">Contact support</a>
+          </div>
         </div>
-        <ul class="feature-list">
-          <li class="feature-item reveal">
-            <span class="feature-dot" aria-hidden="true"></span>
-            <div><strong>No account required.</strong> Start using LifeVault directly without signing up for a Helperings account.</div>
-          </li>
-          <li class="feature-item reveal reveal-delay-1">
-            <span class="feature-dot" aria-hidden="true"></span>
-            <div><strong>Stored on your device.</strong> Your records, attachments, and personal entries remain local unless you choose to export or share them.</div>
-          </li>
-          <li class="feature-item reveal reveal-delay-2">
-            <span class="feature-dot" aria-hidden="true"></span>
-            <div><strong>You stay in control.</strong> Manage app locks, exports, backups, and data deletion directly in Settings.</div>
-          </li>
-        </ul>
       </div>
     </section>
   </main>

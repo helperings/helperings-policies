@@ -4,6 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="referrer" content="no-referrer">
+  <meta name="description" content="FlowPilot by Helperings — a focused workflow and automation companion on Android with no account required.">
   <title>FlowPilot by Helperings</title>
   <link rel="icon" href="../assets/favicon.ico">
   <link rel="stylesheet" href="../styles/tokens.css">
@@ -35,43 +36,154 @@
 
   <main id="main">
     <section class="product-hero">
-      <div class="container container-narrow reveal is-visible">
-        <div class="breadcrumb">
-          <a href="../index.html">Home</a>
-          <span>/</span>
-          <span>FlowPilot</span>
+      <div class="container product-hero-grid">
+        <div class="reveal is-visible">
+          <div class="breadcrumb">
+            <a href="../index.html">Home</a>
+            <span>/</span>
+            <span>FlowPilot</span>
+          </div>
+          <span class="card-badge" style="display:inline-block;margin-bottom:var(--helperings-space-12)">by Helperings · Android</span>
+          <h1>Automate everyday work right from your phone.</h1>
+          <p class="lead" style="margin-top:var(--helperings-space-16);color:var(--helperings-muted);font-size:1.12rem;max-width:52ch;">
+            FlowPilot brings workflows, optional triggers, and AI steps together on your device — with no Helperings account required and full control over every permission.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#features">Explore features</a>
+            <a class="btn btn-secondary" href="../flowpilot.html">Privacy policy</a>
+          </div>
         </div>
-        <span class="card-badge" style="display:inline-block;margin-bottom:var(--helperings-space-12)">by Helperings · Android</span>
-        <h1>FlowPilot</h1>
-        <p class="lead" style="margin-top:var(--helperings-space-16);color:var(--helperings-muted);font-size:1.12rem;">
-          A focused workflow and productivity companion built to help you organize and automate everyday tasks on your device — no account required.
-        </p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="../flowpilot.html">Read privacy policy</a>
-          <a class="btn btn-secondary" href="../deletion.html">Delete data guide</a>
+
+        <div class="reveal is-visible reveal-delay-1" aria-label="FlowPilot app preview illustration">
+          <div class="device-frame">
+            <div class="device-screen">
+              <div class="device-notch" aria-hidden="true"></div>
+              <div class="mock-bar">
+                <span>FlowPilot</span>
+                <span class="mock-pill">Active</span>
+              </div>
+              <div class="mock-card mock-step">
+                <div class="mock-icon">1</div>
+                <div>
+                  <strong>Trigger</strong>
+                  <span>Selected notification or file</span>
+                </div>
+              </div>
+              <div class="mock-connector" aria-hidden="true"></div>
+              <div class="mock-card mock-step">
+                <div class="mock-icon">2</div>
+                <div>
+                  <strong>Process</strong>
+                  <span>Rules, variables &amp; optional AI</span>
+                </div>
+              </div>
+              <div class="mock-connector" aria-hidden="true"></div>
+              <div class="mock-card mock-step">
+                <div class="mock-icon">3</div>
+                <div>
+                  <strong>Action</strong>
+                  <span>Save result or call webhook</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="stat-grid reveal">
+          <div class="stat-card">
+            <strong>No account</strong>
+            <span>Workflows, variables, and run history live on your device.</span>
+          </div>
+          <div class="stat-card">
+            <strong>Opt-in permissions</strong>
+            <span>Enable only the triggers and document locations you want.</span>
+          </div>
+          <div class="stat-card">
+            <strong>Credential store</strong>
+            <span>Keep provider keys separate from prompts and workflow text.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2>Built for focused, transparent automation</h2>
+          <p>Review what each step sends, where it goes, and pause or revoke access anytime.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card reveal">
+            <h3>On-device workflows</h3>
+            <p>Build and manage workflows, settings, variables, and run history directly on your phone without signing into a cloud account.</p>
+          </article>
+          <article class="card reveal reveal-delay-1">
+            <h3>Optional background triggers</h3>
+            <p>Match selected app notifications or granted document folders only when you opt in. Pause processing anytime in Diagnostics.</p>
+          </article>
+          <article class="card reveal reveal-delay-2">
+            <h3>HTTP, webhooks &amp; AI steps</h3>
+            <p>Connect external services and AI providers when you choose. Review destinations and disable AI access per provider anytime.</p>
+          </article>
+          <article class="card reveal">
+            <h3>Dedicated credential store</h3>
+            <p>Store API keys securely outside workflow prompts, variables, and shared text. Clear keys whenever you like.</p>
+          </article>
+          <article class="card reveal reveal-delay-1">
+            <h3>AI safety reporting</h3>
+            <p>Optional safety reporting sends only the category you select — never prompts, responses, keys, or personal files.</p>
+          </article>
+          <article class="card reveal reveal-delay-2">
+            <h3>Lifetime Pro via Google Play</h3>
+            <p>Purchases and restores are managed cleanly by Google Play. Third-party services and AI providers bill separately if used.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section section-alt">
+      <div class="container container-narrow">
+        <div class="section-header reveal">
+          <h2>Frequently asked questions</h2>
+          <p>Key details about permissions, external connections, and deleting your data.</p>
+        </div>
+        <div class="faq-list reveal">
+          <details class="faq-item">
+            <summary>Do I need a Helperings account to use FlowPilot?</summary>
+            <div class="faq-body">No. Workflows, settings, variables, and run history are stored on your device with no account required.</div>
+          </details>
+          <details class="faq-item">
+            <summary>Does FlowPilot send data to external services automatically?</summary>
+            <div class="faq-body">No. Data only leaves your device when a workflow step you configured uses HTTP, webhooks, or an AI provider. You control every destination.</div>
+          </details>
+          <details class="faq-item">
+            <summary>Can I stop background notification processing?</summary>
+            <div class="faq-body">Yes. Disable processing inside Diagnostics at any time, or revoke notification access directly in Android settings.</div>
+          </details>
+          <details class="faq-item">
+            <summary>How do I remove my data and keys?</summary>
+            <div class="faq-body">Disable active workflows, clear saved credentials in AI settings, and clear app storage in Android settings. See the <a href="../deletion.html">data deletion guide</a> for complete steps.</div>
+          </details>
         </div>
       </div>
     </section>
 
     <section class="section">
-      <div class="container container-narrow">
-        <div class="section-header reveal">
-          <h2>Highlights</h2>
+      <div class="container">
+        <div class="cta-banner reveal">
+          <div>
+            <h2>Clear controls, honest privacy</h2>
+            <p>Review the FlowPilot privacy policy or contact support without attaching keys or private documents.</p>
+          </div>
+          <div class="hero-actions" style="margin-top:0">
+            <a class="btn btn-primary" href="../flowpilot.html">Read privacy policy</a>
+            <a class="btn btn-secondary" href="../support.html">Contact support</a>
+          </div>
         </div>
-        <ul class="feature-list">
-          <li class="feature-item reveal">
-            <span class="feature-dot" aria-hidden="true"></span>
-            <div><strong>No account required.</strong> Workflows, settings, and history stay on your device without needing a Helperings sign-in.</div>
-          </li>
-          <li class="feature-item reveal reveal-delay-1">
-            <span class="feature-dot" aria-hidden="true"></span>
-            <div><strong>Optional permissions.</strong> You choose which access and external connections to enable, and you can revoke them anytime.</div>
-          </li>
-          <li class="feature-item reveal reveal-delay-2">
-            <span class="feature-dot" aria-hidden="true"></span>
-            <div><strong>Clear purchase handling.</strong> Purchases and restores are handled transparently through Google Play.</div>
-          </li>
-        </ul>
       </div>
     </section>
   </main>
