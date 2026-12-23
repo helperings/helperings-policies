@@ -804,3 +804,126 @@ main {
   .device-frame { animation: none; }
   .mock-card:hover { transform: none; }
 }
+
+/* Modern Alignment & Visual Refinement Pass */
+.section-header {
+  margin-inline: auto;
+  text-align: center;
+  max-width: 62ch;
+}
+.section-header h2 {
+  letter-spacing: -0.03em;
+}
+.section-header p {
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+.hero h1 {
+  letter-spacing: -0.035em;
+  line-height: 1.1;
+}
+.hero .lead {
+  text-wrap: pretty;
+}
+
+.card {
+  position: relative;
+  border-color: color-mix(in srgb, var(--helperings-text) 12%, transparent);
+  box-shadow: 0 2px 10px color-mix(in srgb, var(--helperings-text) 4%, transparent);
+  align-items: flex-start;
+  text-align: left;
+}
+.card::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 2px;
+  border-radius: var(--helperings-radius-large) var(--helperings-radius-large) 0 0;
+  background: linear-gradient(90deg, var(--helperings-primary), transparent);
+  opacity: 0;
+  transition: opacity var(--helperings-duration-normal) ease;
+}
+.card:hover::before {
+  opacity: 1;
+}
+.card p {
+  line-height: 1.6;
+  text-wrap: pretty;
+}
+.card-footer {
+  width: 100%;
+  justify-content: space-between;
+  padding-top: var(--helperings-space-12);
+  border-top: 1px solid color-mix(in srgb, var(--helperings-text) 8%, transparent);
+}
+
+.stat-card {
+  text-align: center;
+  box-shadow: 0 2px 12px color-mix(in srgb, var(--helperings-text) 4%, transparent);
+}
+.stat-card strong {
+  font-size: 1.35rem;
+  letter-spacing: -0.02em;
+}
+
+/* Modernized FAQ Accordion */
+.faq-list {
+  gap: var(--helperings-space-16);
+}
+.faq-item {
+  border: 1px solid color-mix(in srgb, var(--helperings-text) 12%, transparent);
+  border-radius: var(--helperings-radius-large);
+  box-shadow: 0 2px 8px color-mix(in srgb, var(--helperings-text) 4%, transparent);
+  overflow: hidden;
+}
+.faq-item:hover {
+  border-color: color-mix(in srgb, var(--helperings-primary) 35%, transparent);
+}
+.faq-item[open] {
+  border-color: color-mix(in srgb, var(--helperings-primary) 45%, transparent);
+  box-shadow: 0 10px 26px color-mix(in srgb, var(--helperings-primary) 10%, transparent);
+}
+.faq-item summary {
+  font-size: 1.02rem;
+  line-height: 1.4;
+  padding: var(--helperings-space-20) var(--helperings-space-24);
+  text-align: left;
+}
+.faq-item summary::after {
+  flex: none;
+  width: 28px;
+  height: 28px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--helperings-primary) 10%, transparent);
+  font-size: 1.1rem;
+  line-height: 1;
+}
+.faq-body {
+  padding: 0 var(--helperings-space-24) var(--helperings-space-20);
+  text-align: left;
+  border-top: 1px solid color-mix(in srgb, var(--helperings-text) 6%, transparent);
+  padding-top: var(--helperings-space-16);
+}
+
+.cta-banner {
+  background: linear-gradient(
+    135deg,
+    color-mix(in srgb, var(--helperings-primary) 12%, var(--helperings-surface)),
+    var(--helperings-surface)
+  );
+  box-shadow: 0 12px 32px color-mix(in srgb, var(--helperings-primary) 8%, transparent);
+}
+
+.feature-item {
+  align-items: flex-start;
+  text-align: left;
+  line-height: 1.6;
+}
+.article-wrap p,
+.article-wrap li {
+  line-height: 1.7;
+  text-wrap: pretty;
+}
