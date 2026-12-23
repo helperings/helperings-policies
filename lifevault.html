@@ -1,24 +1,102 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="referrer" content="no-referrer"><title>LifeVault privacy policy · Helperings</title>
-<style>:root{color-scheme:light;--primary:#066B68;--onPrimary:#FFFFFF;--background:#F5F9F8;--surface:#FFFFFF;--text:#142928;--muted:#465D59;--success:#166534;--warning:#92400E;--error:#B91C1C;--info:#075985;--focus:#066B68}@media(prefers-color-scheme:dark){:root{color-scheme:dark;--primary:#79F2DC;--onPrimary:#101C1C;--background:#101C1C;--surface:#192927;--text:#FCFCFC;--muted:#B3C8C3;--success:#86EFAC;--warning:#FDE047;--error:#FCA5A5;--info:#7DD3FC;--focus:#79F2DC}}
-*{box-sizing:border-box}
-body{margin:0;background:var(--background);color:var(--text);font:1.06rem/1.65 system-ui,sans-serif;overflow-wrap:anywhere}
-header{background:var(--surface);border-bottom:1px solid color-mix(in srgb,var(--text) 15%,transparent)}
-header div,main,footer{max-width:48rem;margin:auto;padding:1rem 1.25rem}
-header strong{font-size:1.3rem;letter-spacing:-.04em;color:var(--primary)}
-nav{display:flex;flex-wrap:wrap;gap:0 1.2rem}
-nav a{display:flex;align-items:center;min-height:3rem;font-size:.94rem}
-a{color:var(--primary);text-underline-offset:.25em}
-[aria-current]{font-weight:700;color:var(--text)}
-a:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
-small,footer{color:var(--muted)}
-h1,h2{line-height:1.2;letter-spacing:-.03em;text-wrap:balance}
-h1{font-size:clamp(2rem,6vw,3rem);margin:1.8rem 0 .6rem}
-h2{font-size:1.28rem;margin:2rem 0 .4rem}
-p{margin:0 0 1rem}
-footer{border-top:1px solid var(--muted);font-size:1rem;padding-block:1.5rem 3rem}
-</style></head><body>
-<header><div><strong>Helperings</strong><nav aria-label="Information"><a href="index.html">Overview</a><a href="support.html">Support</a><a href="deletion.html">Delete data</a><a href="terms.html">Terms</a><a href="lifevault.html" aria-current="page">LifeVault</a><a href="flowpilot.html">FlowPilot</a></nav></div></header>
-<main><h1>LifeVault privacy policy</h1><small>Effective 19 December 2026 · Helperings</small><h2>Helperings · LifeVault</h2><p>You can use LifeVault without an account. Records including finances, notes, reminders, personal documents and their details are stored on this device. LifeVault uses an encrypted database and encrypts vault attachments.</p><h2>Fitness, nutrition and health notes</h2><p>Fitness Log uses meals, calories, workout duration, distance, sets, repetitions, weights and notes you enter to show daily summaries. You may also store health documents, insurance details and emergency notes. These records stay on your device unless you export or share them. Encrypted backups can include fitness entries. Delete entries in the app and remove old backups separately.</p><h2>Personal record keeping</h2><p>LifeVault is not a medical device and does not diagnose, treat, cure or prevent medical conditions. Consult a qualified healthcare professional for medical advice.</p><h2>Device access</h2><p>Android handles biometric checks. LifeVault receives the authentication result. Reminders can appear on your lock screen. Change biometric access in LifeVault and notification visibility in Android settings.</p><h2>Sharing and Google Play</h2><p>LifeVault has no direct internet permission. Google Play processes purchase, restoration and update requests. File exports and backups go to the destination you choose, which may include cloud storage. Destination apps have their own privacy practices.</p><h2>Retention and deletion</h2><p>Keep backup passwords safe. LifeVault cannot recover them. Use Settings to erase local records or clear app storage in Android. This can permanently remove access to encrypted files. Remove external copies separately. Clearing storage does not erase Google Play purchase records.</p><h2>Privacy and support</h2><p>Contact Helperings at helperings.support@gmail.com. Do not send vault contents, backup passwords or personal documents.</p><h2>Purchases and services</h2><p>Google Play and its supporting services may process purchase identifiers, transaction status, device information and diagnostics under their own policies. Helperings does not operate a shared app account or include advertising.</p><h2>Privacy requests</h2><p>Email Helperings using the address below for privacy questions or requests to delete correspondence. We use your address and the information you choose to send to answer your request. We cannot remotely retrieve or erase local records. See the data deletion guide for device and backup steps.</p></main>
-<footer>Privacy and support · <a href="mailto:helperings.support@gmail.com">helperings.support@gmail.com</a></footer></body></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>LifeVault privacy policy · Helperings</title>
+  <link rel="icon" href="assets/favicon.ico">
+  <link rel="stylesheet" href="styles/tokens.css">
+  <link rel="stylesheet" href="styles/site.css">
+  <script src="scripts/site.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="index.html">
+        <img src="assets/logo-96.png" alt="" width="32" height="32">
+        <span>Helperings</span>
+      </a>
+      <div class="nav-wrap">
+        <nav id="site-nav" class="site-nav" aria-label="Primary">
+          <a href="index.html">Home</a>
+          <a href="products/lifevault.html">LifeVault</a>
+          <a href="products/flowpilot.html">FlowPilot</a>
+          <a href="products/modules.html">Modules</a>
+          <a href="about.html">About</a>
+          <a href="privacy.html" aria-current="page">Privacy</a>
+          <a href="support.html">Support</a>
+        </nav>
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Switch theme">Dark</button>
+        <button id="menu-toggle" class="icon-btn menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="article-wrap">
+    <div class="container container-narrow reveal is-visible">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span>/</span>
+        <a href="products/lifevault.html">LifeVault</a>
+        <span>/</span>
+        <span>Privacy policy</span>
+      </div>
+      <h1>LifeVault privacy policy</h1>
+      <span class="effective">Effective 19 December 2026 · Helperings</span>
+      <h2>Helperings · LifeVault</h2>
+      <p>You can use LifeVault without an account. Records including finances, notes, reminders, personal documents and their details are stored on this device. LifeVault uses an encrypted database and encrypts vault attachments.</p>
+      <h2>Fitness, nutrition and health notes</h2>
+      <p>Fitness Log uses meals, calories, workout duration, distance, sets, repetitions, weights and notes you enter to show daily summaries. You may also store health documents, insurance details and emergency notes. These records stay on your device unless you export or share them. Encrypted backups can include fitness entries. Delete entries in the app and remove old backups separately.</p>
+      <h2>Personal record keeping</h2>
+      <p>LifeVault is not a medical device and does not diagnose, treat, cure or prevent medical conditions. Consult a qualified healthcare professional for medical advice.</p>
+      <h2>Device access</h2>
+      <p>Android handles biometric checks. LifeVault receives the authentication result. Reminders can appear on your lock screen. Change biometric access in LifeVault and notification visibility in Android settings.</p>
+      <h2>Sharing and Google Play</h2>
+      <p>LifeVault has no direct internet permission. Google Play processes purchase, restoration and update requests. File exports and backups go to the destination you choose, which may include cloud storage. Destination apps have their own privacy practices.</p>
+      <h2>Retention and deletion</h2>
+      <p>Keep backup passwords safe. LifeVault cannot recover them. Use Settings to erase local records or clear app storage in Android. This can permanently remove access to encrypted files. Remove external copies separately. Clearing storage does not erase Google Play purchase records.</p>
+      <h2>Privacy and support</h2>
+      <p>Contact Helperings at helperings.support@gmail.com. Do not send vault contents, backup passwords or personal documents.</p>
+      <h2>Purchases and services</h2>
+      <p>Google Play and its supporting services may process purchase identifiers, transaction status, device information and diagnostics under their own policies. Helperings does not operate a shared app account or include advertising.</p>
+      <h2>Privacy requests</h2>
+      <p>Email Helperings using the address below for privacy questions or requests to delete correspondence. We use your address and the information you choose to send to answer your request. We cannot remotely retrieve or erase local records. See the data deletion guide for device and backup steps.</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>Helperings</h4>
+          <p>Calm, capable, transparent software. Parent brand for LifeVault, FlowPilot, and Modules.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Products</h4>
+          <ul>
+            <li><a href="products/lifevault.html">LifeVault</a></li>
+            <li><a href="products/flowpilot.html">FlowPilot</a></li>
+            <li><a href="products/modules.html">Modules</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Trust &amp; info</h4>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="privacy.html">Privacy overview</a></li>
+            <li><a href="terms.html">Terms</a></li>
+            <li><a href="deletion.html">Delete data</a></li>
+            <li><a href="support.html">Support</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© Helperings · Hosted on GitHub Pages</span>
+        <a href="mailto:helperings.support@gmail.com">helperings.support@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

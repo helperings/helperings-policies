@@ -1,24 +1,161 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="referrer" content="no-referrer"><title>Helperings app privacy · Helperings</title>
-<style>:root{color-scheme:light;--primary:#066B68;--onPrimary:#FFFFFF;--background:#F5F9F8;--surface:#FFFFFF;--text:#142928;--muted:#465D59;--success:#166534;--warning:#92400E;--error:#B91C1C;--info:#075985;--focus:#066B68}@media(prefers-color-scheme:dark){:root{color-scheme:dark;--primary:#79F2DC;--onPrimary:#101C1C;--background:#101C1C;--surface:#192927;--text:#FCFCFC;--muted:#B3C8C3;--success:#86EFAC;--warning:#FDE047;--error:#FCA5A5;--info:#7DD3FC;--focus:#79F2DC}}
-*{box-sizing:border-box}
-body{margin:0;background:var(--background);color:var(--text);font:1.06rem/1.65 system-ui,sans-serif;overflow-wrap:anywhere}
-header{background:var(--surface);border-bottom:1px solid color-mix(in srgb,var(--text) 15%,transparent)}
-header div,main,footer{max-width:48rem;margin:auto;padding:1rem 1.25rem}
-header strong{font-size:1.3rem;letter-spacing:-.04em;color:var(--primary)}
-nav{display:flex;flex-wrap:wrap;gap:0 1.2rem}
-nav a{display:flex;align-items:center;min-height:3rem;font-size:.94rem}
-a{color:var(--primary);text-underline-offset:.25em}
-[aria-current]{font-weight:700;color:var(--text)}
-a:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
-small,footer{color:var(--muted)}
-h1,h2{line-height:1.2;letter-spacing:-.03em;text-wrap:balance}
-h1{font-size:clamp(2rem,6vw,3rem);margin:1.8rem 0 .6rem}
-h2{font-size:1.28rem;margin:2rem 0 .4rem}
-p{margin:0 0 1rem}
-footer{border-top:1px solid var(--muted);font-size:1rem;padding-block:1.5rem 3rem}
-</style></head><body>
-<header><div><strong>Helperings</strong><nav aria-label="Information"><a href="index.html" aria-current="page">Overview</a><a href="support.html">Support</a><a href="deletion.html">Delete data</a><a href="terms.html">Terms</a><a href="lifevault.html">LifeVault</a><a href="flowpilot.html">FlowPilot</a></nav></div></header>
-<main><h1>Helperings app privacy</h1><small>Effective 19 December 2026 · Helperings</small><h2>About these notices</h2><p>LifeVault and FlowPilot work without a Helperings account. Each app has separate data storage, permissions and purchases. See the individual app policies for details.</p><h2>External services</h2><p>Google Play manages billing. Optional exports, connected services and shared content may leave your device. Check the destination before sharing.</p><h2>About this website</h2><p>These pages are hosted by GitHub Pages. GitHub records visitor IP addresses for security. The pages use no analytics scripts, forms or advertising.</p></main>
-<footer>Privacy and support · <a href="mailto:helperings.support@gmail.com">helperings.support@gmail.com</a></footer></body></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Helperings builds calm, capable, privacy-first software including LifeVault, FlowPilot, and Modules.">
+  <title>Helperings — Calm, capable software</title>
+  <link rel="icon" href="assets/favicon.ico">
+  <link rel="stylesheet" href="styles/tokens.css">
+  <link rel="stylesheet" href="styles/site.css">
+  <script src="scripts/site.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="index.html">
+        <img src="assets/logo-96.png" alt="" width="32" height="32">
+        <span>Helperings</span>
+      </a>
+      <div class="nav-wrap">
+        <nav id="site-nav" class="site-nav" aria-label="Primary">
+          <a href="index.html" aria-current="page">Home</a>
+          <a href="products/lifevault.html">LifeVault</a>
+          <a href="products/flowpilot.html">FlowPilot</a>
+          <a href="products/modules.html">Modules</a>
+          <a href="about.html">About</a>
+          <a href="privacy.html">Privacy</a>
+          <a href="support.html">Support</a>
+        </nav>
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Switch theme">Dark</button>
+        <button id="menu-toggle" class="icon-btn menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="reveal is-visible">
+          <div class="hero-eyebrow">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>Helperings product family</span>
+          </div>
+          <h1>Calm, capable tools built with clear privacy.</h1>
+          <p class="lead">
+            Helperings is the parent brand behind LifeVault, FlowPilot, and Modules.
+            Each product keeps its own focused identity while sharing a consistent visual foundation, accessible interaction standards, and honest data practices.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#products">Explore products</a>
+            <a class="btn btn-secondary" href="about.html">About Helperings</a>
+          </div>
+        </div>
+        <div class="hero-visual reveal is-visible reveal-delay-1" aria-hidden="true">
+          <div class="logo-frame">
+            <img src="assets/logo-192.png" alt="Helperings logo" width="144" height="144">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="products" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2>Products</h2>
+          <p>Distinct tools endorsed by Helperings. No forced account across separate apps, and clear boundaries for what stays on your device.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card reveal">
+            <span class="card-badge">Android app</span>
+            <h3>LifeVault</h3>
+            <p>Personal vault and records organization designed to work without a Helperings account, with separate local storage, permissions, and transparent policies.</p>
+            <div class="card-footer">
+              <a class="card-link" href="products/lifevault.html">View product →</a>
+              <a class="card-link muted" href="lifevault.html">Privacy notice</a>
+            </div>
+          </article>
+
+          <article class="card reveal reveal-delay-1">
+            <span class="card-badge">Android app</span>
+            <h3>FlowPilot</h3>
+            <p>Focused workflow and productivity companion built with its own namespace, theme, and local-first workflows. Works without a Helperings account.</p>
+            <div class="card-footer">
+              <a class="card-link" href="products/flowpilot.html">View product →</a>
+              <a class="card-link muted" href="flowpilot.html">Privacy notice</a>
+            </div>
+          </article>
+
+          <article class="card reveal reveal-delay-2">
+            <span class="card-badge">Web &amp; platform</span>
+            <h3>Modules</h3>
+            <p>Modular web and cloud application foundation powering first-party apps and shared frontend capabilities under a unified design system contract.</p>
+            <div class="card-footer">
+              <a class="card-link" href="products/modules.html">View product →</a>
+              <a class="card-link muted" href="about.html#design-system">Design system</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2>Standard design, everywhere</h2>
+          <p>Guided by the Helperings Design System across web, mobile, and documentation.</p>
+        </div>
+        <div class="grid-3">
+          <div class="card reveal">
+            <h3>Calm &amp; transparent voice</h3>
+            <p>Plain language, sentence case, real operation states, and honest privacy claims — without hype or manipulative urgency.</p>
+          </div>
+          <div class="card reveal reveal-delay-1">
+            <h3>Accessible by default</h3>
+            <p>Strong light and dark contrast tokens, visible focus outlines, 48px minimum touch targets, and full reduced-motion support.</p>
+          </div>
+          <div class="card reveal reveal-delay-2">
+            <h3>Privacy-first static web</h3>
+            <p>Zero analytics scripts, zero advertising, and zero tracking forms. Pages respect your system color preference and work offline-friendly.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>Helperings</h4>
+          <p>Calm, capable, transparent software. Parent brand for LifeVault, FlowPilot, and Modules.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Products</h4>
+          <ul>
+            <li><a href="products/lifevault.html">LifeVault</a></li>
+            <li><a href="products/flowpilot.html">FlowPilot</a></li>
+            <li><a href="products/modules.html">Modules</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Trust &amp; info</h4>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="privacy.html">Privacy overview</a></li>
+            <li><a href="terms.html">Terms</a></li>
+            <li><a href="deletion.html">Delete data</a></li>
+            <li><a href="support.html">Support</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© Helperings · Hosted on GitHub Pages</span>
+        <a href="mailto:helperings.support@gmail.com">helperings.support@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
