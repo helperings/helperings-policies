@@ -927,3 +927,20 @@ main {
   line-height: 1.7;
   text-wrap: pretty;
 }
+
+.social-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--helperings-space-12);
+  align-items: center;
+}
+.social-links a {
+  color: var(--helperings-muted);
+  text-decoration: none;
+  font-weight: 500;
+  transition: color var(--helperings-duration-fast) ease;
+}
+.social-links a:hover {
+  color: var(--helperings-primary);
+  text-decoration: underline;
+}
