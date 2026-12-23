@@ -79,12 +79,63 @@
       });
     }
 
+    document.querySelectorAll(".nav-dropdown").forEach(function (dd) {
+      const trigger = dd.querySelector(".nav-dropdown-trigger");
+      const menu = dd.querySelector(".nav-dropdown-menu");
+      if (!trigger || !menu) return;
+
+      function positionMenu() {
+        if (window.innerWidth <= 768) {
+          menu.style.left = "";
+          menu.style.top = "";
+          return;
+        }
+        const rect = trigger.getBoundingClientRect();
+        const menuWidth = 264;
+        const left = Math.max(
+          16,
+          Math.min(
+            rect.left + rect.width / 2 - menuWidth / 2,
+            window.innerWidth - menuWidth - 16
+          )
+        );
+        menu.style.left = left + "px";
+        menu.style.top = rect.bottom + 8 + "px";
+      }
+
+      trigger.addEventListener("click", function (event) {
+        event.stopPropagation();
+        const isOpen = dd.classList.toggle("open");
+        trigger.setAttribute("aria-expanded", String(isOpen));
+        if (isOpen) positionMenu();
+      });
+
+      window.addEventListener("resize", function () {
+        if (dd.classList.contains("open")) positionMenu();
+      });
+    });
+
     document.addEventListener("click", function (event) {
-      document.querySelectorAll(".nav-dropdown[open]").forEach(function (dd) {
+      document.querySelectorAll(".nav-dropdown.open").forEach(function (dd) {
         if (!dd.contains(event.target)) {
-          dd.removeAttribute("open");
+          dd.classList.remove("open");
+          const trigger = dd.querySelector(".nav-dropdown-trigger");
+          if (trigger) trigger.setAttribute("aria-expanded", "false");
         }
       });
+    });
+
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape") {
+        document.querySelectorAll(".nav-dropdown.open").forEach(function (dd) {
+          dd.classList.remove("open");
+          const trigger = dd.querySelector(".nav-dropdown-trigger");
+          if (trigger) {
+            trigger.setAttribute("aria-expanded", "false");
+            trigger.focus();
+          }
+        });
+      }
     });
 
     const reveals = document.querySelectorAll(".reveal");

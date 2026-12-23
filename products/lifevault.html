@@ -27,13 +27,13 @@
       <div class="nav-wrap">
         <nav id="site-nav" class="site-nav" aria-label="Primary">
           <a href="../index.html">Home</a>
-          <details class="nav-dropdown" data-active="true">
-            <summary>Apps</summary>
-            <div class="nav-dropdown-menu">
-              <a href="lifevault.html" aria-current="page">LifeVault</a>
-              <a href="flowpilot.html">FlowPilot</a>
+          <div class="nav-dropdown" data-active="true">
+            <button type="button" class="nav-dropdown-trigger" aria-expanded="false" aria-haspopup="menu">Apps</button>
+            <div class="nav-dropdown-menu" role="menu">
+              <a href="lifevault.html" role="menuitem" aria-current="page"><strong>LifeVault</strong><span>Private on-device personal vault</span></a>
+              <a href="flowpilot.html" role="menuitem"><strong>FlowPilot</strong><span>Focused workflow automation</span></a>
             </div>
-          </details>
+          </div>
           <a href="../about.html">About</a>
           <a href="../privacy.html">Privacy</a>
           <a href="../support.html">Support</a>

@@ -100,8 +100,7 @@ small, .muted {
   align-items: center;
   justify-content: space-between;
   gap: var(--helperings-space-16);
-  min-height: 4rem;
-  padding-block: var(--helperings-space-8);
+  height: 4rem;
 }
 .brand-link {
   display: inline-flex;
@@ -131,29 +130,30 @@ small, .muted {
 }
 .site-nav {
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   align-items: center;
-  gap: var(--helperings-space-4);
+  gap: 2px;
 }
-.site-nav a {
+.site-nav > a {
   display: inline-flex;
   align-items: center;
-  min-height: var(--helperings-layout-target);
-  padding-inline: var(--helperings-space-12);
-  border-radius: var(--helperings-radius-small);
+  height: 40px;
+  padding-inline: 14px;
+  border-radius: 999px;
   color: var(--helperings-muted);
   text-decoration: none;
   font-size: var(--helperings-size-label);
   font-weight: 500;
+  white-space: nowrap;
   transition: color var(--helperings-duration-fast) ease, background var(--helperings-duration-fast) ease;
 }
-.site-nav a:hover {
+.site-nav > a:hover {
   color: var(--helperings-primary);
   background: color-mix(in srgb, var(--helperings-primary) 8%, transparent);
 }
-.site-nav a[aria-current="page"] {
+.site-nav > a[aria-current="page"] {
   color: var(--helperings-primary);
-  font-weight: 700;
+  font-weight: 600;
   background: color-mix(in srgb, var(--helperings-primary) 10%, transparent);
 }
 
@@ -955,31 +955,31 @@ main {
   text-decoration: underline;
 }
 
-/* Accessible Header Apps Dropdown (Refined) */
+/* Accessible Header Apps Dropdown (Popover — Zero Layout Shift) */
 .nav-dropdown {
   position: relative;
   display: inline-flex;
   align-items: center;
 }
-.nav-dropdown summary {
-  list-style: none;
+.nav-dropdown-trigger {
+  appearance: none;
+  border: 0;
+  background: transparent;
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  min-height: 40px;
-  padding: 0 14px;
+  height: 40px;
+  padding-inline: 14px;
   border-radius: 999px;
   color: var(--helperings-muted);
+  font: inherit;
   font-size: var(--helperings-size-label);
   font-weight: 500;
+  white-space: nowrap;
   cursor: pointer;
-  user-select: none;
   transition: color var(--helperings-duration-fast) ease, background var(--helperings-duration-fast) ease;
 }
-.nav-dropdown summary::-webkit-details-marker {
-  display: none;
-}
-.nav-dropdown summary::after {
+.nav-dropdown-trigger::after {
   content: "";
   width: 6px;
   height: 6px;
@@ -988,83 +988,96 @@ main {
   transform: rotate(45deg) translateY(-2px);
   transition: transform 180ms ease;
 }
-.nav-dropdown[open] summary::after {
+.nav-dropdown.open .nav-dropdown-trigger::after {
   transform: rotate(-135deg) translateY(-1px);
 }
-.nav-dropdown summary:hover,
-.nav-dropdown[open] summary {
+.nav-dropdown-trigger:hover,
+.nav-dropdown.open .nav-dropdown-trigger {
   color: var(--helperings-primary);
   background: color-mix(in srgb, var(--helperings-primary) 10%, transparent);
 }
-.nav-dropdown[data-active="true"] summary {
+.nav-dropdown[data-active="true"] .nav-dropdown-trigger {
   color: var(--helperings-primary);
   font-weight: 600;
   background: color-mix(in srgb, var(--helperings-primary) 10%, transparent);
 }
 .nav-dropdown-menu {
-  position: absolute;
-  top: calc(100% + 10px);
-  left: 50%;
-  transform: translateX(-50%);
-  width: 240px;
-  display: grid;
-  gap: 4px;
+  display: none;
+  position: fixed;
+  top: 4.5rem;
+  width: 264px;
   padding: 8px;
   background: var(--helperings-surface);
   border: 1px solid color-mix(in srgb, var(--helperings-text) 12%, transparent);
-  border-radius: 14px;
-  box-shadow: 0 18px 40px color-mix(in srgb, var(--helperings-text) 14%, transparent), 0 2px 6px color-mix(in srgb, var(--helperings-text) 6%, transparent);
-  z-index: 60;
+  border-radius: 16px;
+  box-shadow: 0 20px 44px color-mix(in srgb, var(--helperings-text) 14%, transparent), 0 2px 6px color-mix(in srgb, var(--helperings-text) 6%, transparent);
+  z-index: 80;
+}
+.nav-dropdown.open .nav-dropdown-menu {
+  display: grid;
+  gap: 4px;
   animation: dropdown-in 160ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 @keyframes dropdown-in {
-  from { opacity: 0; transform: translateX(-50%) translateY(-6px) scale(0.98); }
-  to { opacity: 1; transform: translateX(-50%) translateY(0) scale(1); }
+  from { opacity: 0; transform: translateY(-6px) scale(0.98); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
 }
 .nav-dropdown-menu a {
   display: grid;
   gap: 2px;
   width: 100%;
-  min-height: auto;
   padding: 10px 12px;
-  border-radius: 10px;
+  border-radius: 12px;
   color: var(--helperings-text);
-  font-weight: 600;
-  font-size: 0.92rem;
   text-decoration: none;
-  transition: background var(--helperings-duration-fast) ease, color var(--helperings-duration-fast) ease;
+  transition: background var(--helperings-duration-fast) ease;
+}
+.nav-dropdown-menu a strong {
+  font-size: 0.92rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+.nav-dropdown-menu a span {
+  font-size: 0.78rem;
+  color: var(--helperings-muted);
+  font-weight: 400;
+  line-height: 1.35;
 }
 .nav-dropdown-menu a:hover {
   background: color-mix(in srgb, var(--helperings-primary) 10%, transparent);
+}
+.nav-dropdown-menu a:hover strong,
+.nav-dropdown-menu a[aria-current="page"] strong {
   color: var(--helperings-primary);
 }
 .nav-dropdown-menu a[aria-current="page"] {
-  background: color-mix(in srgb, var(--helperings-primary) 12%, transparent);
-  color: var(--helperings-primary);
+  background: color-mix(in srgb, var(--helperings-primary) 10%, transparent);
 }
 @media (max-width: 768px) {
+  .site-nav {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .site-nav > a,
+  .nav-dropdown-trigger {
+    width: 100%;
+    height: 44px;
+    border-radius: var(--helperings-radius-small);
+    justify-content: space-between;
+  }
   .nav-dropdown {
     display: block;
     width: 100%;
   }
-  .nav-dropdown summary {
-    width: 100%;
-    justify-content: space-between;
-    border-radius: var(--helperings-radius-small);
-    padding: 0 var(--helperings-space-12);
-    min-height: var(--helperings-layout-target);
-  }
   .nav-dropdown-menu {
     position: static;
-    transform: none;
     width: 100%;
     box-shadow: none;
     border: none;
     border-left: 2px solid color-mix(in srgb, var(--helperings-primary) 28%, transparent);
     border-radius: 0;
-    margin: 4px 0 6px var(--helperings-space-12);
-    padding: 0 0 0 var(--helperings-space-8);
+    margin: 4px 0 8px 12px;
+    padding: 0 0 0 8px;
     background: transparent;
-    animation: none;
   }
 }
