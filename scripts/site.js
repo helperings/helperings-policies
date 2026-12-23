@@ -79,6 +79,14 @@
       });
     }
 
+    document.addEventListener("click", function (event) {
+      document.querySelectorAll(".nav-dropdown[open]").forEach(function (dd) {
+        if (!dd.contains(event.target)) {
+          dd.removeAttribute("open");
+        }
+      });
+    });
+
     const reveals = document.querySelectorAll(".reveal");
     if (
       "IntersectionObserver" in window &&

@@ -954,3 +954,81 @@ main {
   color: var(--helperings-primary);
   text-decoration: underline;
 }
+
+/* Accessible Header Apps Dropdown */
+.nav-dropdown {
+  position: relative;
+}
+.nav-dropdown summary {
+  list-style: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: var(--helperings-layout-target);
+  padding-inline: var(--helperings-space-12);
+  border-radius: var(--helperings-radius-small);
+  color: var(--helperings-muted);
+  font-size: var(--helperings-size-label);
+  font-weight: 500;
+  cursor: pointer;
+  user-select: none;
+  transition: color var(--helperings-duration-fast) ease, background var(--helperings-duration-fast) ease;
+}
+.nav-dropdown summary::-webkit-details-marker {
+  display: none;
+}
+.nav-dropdown summary::after {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-right: 1.75px solid currentColor;
+  border-bottom: 1.75px solid currentColor;
+  transform: rotate(45deg) translateY(-2px);
+  transition: transform var(--helperings-duration-fast) ease;
+}
+.nav-dropdown[open] summary::after {
+  transform: rotate(-135deg) translateY(-1px);
+}
+.nav-dropdown summary:hover,
+.nav-dropdown[open] summary {
+  color: var(--helperings-primary);
+  background: color-mix(in srgb, var(--helperings-primary) 8%, transparent);
+}
+.nav-dropdown[data-active="true"] summary {
+  color: var(--helperings-primary);
+  font-weight: 700;
+  background: color-mix(in srgb, var(--helperings-primary) 10%, transparent);
+}
+.nav-dropdown-menu {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  min-width: 190px;
+  display: grid;
+  gap: 2px;
+  padding: 6px;
+  background: var(--helperings-surface);
+  border: 1px solid color-mix(in srgb, var(--helperings-text) 14%, transparent);
+  border-radius: var(--helperings-radius-medium);
+  box-shadow: 0 12px 32px color-mix(in srgb, var(--helperings-text) 12%, transparent);
+  z-index: 60;
+}
+.nav-dropdown-menu a {
+  width: 100%;
+  justify-content: flex-start;
+  min-height: 40px;
+  padding-inline: var(--helperings-space-12);
+}
+@media (max-width: 768px) {
+  .nav-dropdown-menu {
+    position: static;
+    box-shadow: none;
+    border: none;
+    border-left: 2px solid color-mix(in srgb, var(--helperings-primary) 25%, transparent);
+    border-radius: 0;
+    margin-left: var(--helperings-space-12);
+    margin-block: 4px;
+    padding: 0 0 0 var(--helperings-space-8);
+    background: transparent;
+  }
+}
