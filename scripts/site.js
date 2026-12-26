@@ -107,6 +107,7 @@
         event.stopPropagation();
         const isOpen = dd.classList.toggle("open");
         trigger.setAttribute("aria-expanded", String(isOpen));
+        menu.hidden = !isOpen;
         if (isOpen) positionMenu();
       });
 
@@ -120,7 +121,9 @@
         if (!dd.contains(event.target)) {
           dd.classList.remove("open");
           const trigger = dd.querySelector(".nav-dropdown-trigger");
+          const menu = dd.querySelector(".nav-dropdown-menu");
           if (trigger) trigger.setAttribute("aria-expanded", "false");
+          if (menu) menu.hidden = true;
         }
       });
     });
@@ -130,6 +133,8 @@
         document.querySelectorAll(".nav-dropdown.open").forEach(function (dd) {
           dd.classList.remove("open");
           const trigger = dd.querySelector(".nav-dropdown-trigger");
+          const menu = dd.querySelector(".nav-dropdown-menu");
+          if (menu) menu.hidden = true;
           if (trigger) {
             trigger.setAttribute("aria-expanded", "false");
             trigger.focus();

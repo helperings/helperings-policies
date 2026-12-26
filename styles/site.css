@@ -1001,6 +1001,9 @@ main {
   font-weight: 600;
   background: color-mix(in srgb, var(--helperings-primary) 10%, transparent);
 }
+.nav-dropdown-menu[hidden] {
+  display: none !important;
+}
 .nav-dropdown-menu {
   display: none;
   position: fixed;
@@ -1013,7 +1016,10 @@ main {
   box-shadow: 0 20px 44px color-mix(in srgb, var(--helperings-text) 14%, transparent), 0 2px 6px color-mix(in srgb, var(--helperings-text) 6%, transparent);
   z-index: 80;
 }
-.nav-dropdown.open .nav-dropdown-menu {
+.nav-dropdown.open .nav-dropdown-menu[hidden] {
+  display: none !important;
+}
+.nav-dropdown-menu {
   display: grid;
   gap: 4px;
   animation: dropdown-in 160ms cubic-bezier(0.22, 1, 0.36, 1);
@@ -1069,7 +1075,10 @@ main {
     display: block;
     width: 100%;
   }
-  .nav-dropdown-menu {
+  .nav-dropdown-menu[hidden] {
+  display: none !important;
+}
+.nav-dropdown-menu {
     position: static;
     width: 100%;
     box-shadow: none;
